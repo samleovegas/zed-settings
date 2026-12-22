@@ -1,0 +1,156 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "cmd-d": "project_panel::CompareMarkedFiles",
+    },
+  },
+  {
+    "context": "ProjectPanel",
+    "unbind": {
+      "alt-d": "project_panel::CompareMarkedFiles",
+    },
+  },
+  {
+    "context": "FileFinder || FileFinder > Picker > Editor || FileFinder > Picker > menu",
+    "bindings": {
+      "cmd-j": "pane::SplitDown",
+    },
+  },
+  {
+    "context": "FileFinder || FileFinder > Picker > Editor || FileFinder > Picker > menu",
+    "unbind": {
+      "cmd-j": "pane::SplitDown",
+    },
+  },
+  {
+    "context": "TextFinder || TextFinder > Picker > Editor || TextFinder > Picker > menu",
+    "unbind": {
+      "cmd-j": "pane::SplitDown",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-b": "workspace::ToggleLeftDock",
+    },
+  },
+  {
+    "context": "!AcpThread > Editor && mode == full",
+    "unbind": {
+      "cmd-shift-e": "pane::RevealInProjectPanel",
+    },
+  },
+  {
+    "context": "AgentPanel",
+    "unbind": {
+      "cmd-shift-e": "project_panel::ToggleFocus",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-shift-e": "project_panel::ToggleFocus",
+    },
+  },
+  {
+    "context": "SettingsWindow",
+    "unbind": {
+      "cmd-shift-e": "settings_editor::ToggleFocusNav",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-b": "workspace::ToggleRightDock",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-j": "multi_workspace::ToggleWorkspaceSidebar"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "alt-cmd-j": "multi_workspace::ToggleWorkspaceSidebar"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "unbind": {
+      "space": "project_panel::Open"
+    }
+  },
+  {
+    "context": "AcpThread",
+    "unbind": {
+      "cmd-shift-g": "agent::SelectPreviousThreadMatch"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-shift-g": "search::SelectPreviousMatch"
+    }
+  },
+  {
+    "bindings": {
+      "cmd-g": "git_panel::Toggle"
+    }
+  },
+  {
+    "bindings": {
+      "cmd-e": "project_panel::Toggle"
+    }
+  },
+  {
+    "context": "AcpThread",
+    "unbind": {
+      "cmd-g": "agent::SelectNextThreadMatch"
+    }
+  },
+  {
+    "context": "ThreadsSidebar",
+    "unbind": {
+      "cmd-g": "agents_sidebar::ToggleThreadHistory"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-g": "search::SelectNextMatch"
+    }
+  },
+  {
+    "context": "TextFinder || TextFinder > Picker > Editor || TextFinder > Picker > menu",
+    "unbind": {
+      "cmd-j": "pane::SplitDown"
+    }
+  },
+  {
+    "bindings": {
+      "cmd-k": "agent::Toggle"
+    }
+  }
+]
